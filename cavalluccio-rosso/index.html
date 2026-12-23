@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3eb">
+<meta name="author" content="Biagio Raucci">
+<title>Il cavalluccio rosso · Bellavista</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/serif.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="reel" viewBox="0 0 42 36"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="17.5" cy="16.5" r="13.8"/><circle cx="17.5" cy="16.5" r="1.4"/><circle cx="17.5" cy="8.5" r="3.3"/><circle cx="25.1" cy="14" r="3.3"/><circle cx="22.2" cy="23" r="3.3"/><circle cx="12.8" cy="23" r="3.3"/><circle cx="9.9" cy="14" r="3.3"/><path d="M18 30.3c6.3 0 7.7-2 12.4-1.6 3.3.3 6.2 3.7 9 2.4"/></g></symbol>
+<symbol id="orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="9" ry="4.3" transform="rotate(-20 12 12)"/><path d="M9.8 18.5c1.7 2.1 3.4 2.8 4.7 2.1 2.2-1.3 1.8-6.2-.8-11.1s-6.5-7.9-8.6-6.7c-1.2.7-1.5 2.4-1 4.7"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M4.6 11a7.4 7.4 0 1 1 1.1 5.2M4.6 5.6v5.5h5.5"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7.5 4.8a.8.8 0 0 1 1.2-.7l11 7.2a.8.8 0 0 1 0 1.4l-11 7.2a.8.8 0 0 1-1.2-.7z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.8h4v14.4H6zm8 0h4v14.4h-4z"/></symbol>
+<symbol id="loop" viewBox="0 0 24 24"><path d="M4.8 9.5V8A2 2 0 0 1 6.8 6h12m-3-3 3.2 3-3.2 3m3.3 5.5V16a2 2 0 0 1-2 2H5.3m3 3-3.2-3 3.2-3"/></symbol>
+<symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM15 8.5a5 5 0 0 1 0 7M18 5.5a9.3 9.3 0 0 1 0 13"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l5.5 6M21.5 9 16 15"/></symbol>
+</defs></svg>
+<div class="page">
+<header><div class="brand"><svg aria-hidden="true"><use href="#reel"/></svg><span>Bellavista</span></div>
+<details class="appearance">
+  <summary><span class="sample" aria-hidden="true"></span>Colori</summary>
+  <div class="palette-panel">
+    <fieldset><legend>Palette della webapp</legend>
+      <div class="presets">
+        <button type="button" data-preset="avorio" aria-pressed="false">Avorio</button>
+        <button type="button" data-preset="golfo" aria-pressed="true">Golfo</button>
+        <button type="button" data-preset="notturno" aria-pressed="false">Notturno</button>
+      </div>
+    </fieldset>
+    <div class="custom-colors">
+      <label>Sfondo<input id="paper-color" type="color" value="#eef4f1"></label>
+      <label>Accento<input id="accent-color" type="color" value="#22696a"></label>
+    </div>
+  </div>
+</details>
+</header>
+<main>
+<section class="exhibit" aria-labelledby="titolo">
+<div class="story">
+<div class="eyebrow"><span class="rule"></span>Cinema napoletano</div>
+<h1 id="titolo">Il cavalluccio<br><em>rosso.</em></h1>
+<p class="film">Così parlò Bellavista</p>
+<p class="credit">Luciano De Crescenzo <span aria-hidden="true">·</span> 1984</p>
+<div class="quote"><div class="eyebrow">Dalla scatola</div><blockquote>«Spaghi troppo corti<br class="wide"> per essere usati»</blockquote></div>
+</div>
+<div class="stage" id="stage">
+<div id="model-panel" class="panel">
+<div class="stage-tag eyebrow"><i></i>Vista a 360°</div>
+<img class="poster" id="poster" src="assets/cavalluccio-laccato.webp?v=ciocche" alt="Cavalluccio rosso laccato con criniera e zoccoli dorati, sella nera e zampa anteriore sollevata.">
+<div id="scene" tabindex="0" role="group" aria-label="Cavalluccio rosso in 3D. Trascina per ruotare oppure usa i tasti freccia. Più e meno per lo zoom, Home per la vista iniziale."></div>
+<span class="register lt" aria-hidden="true"></span><span class="register rt" aria-hidden="true"></span>
+<div class="stage-bottom"><span class="gesture" id="gesture"><svg aria-hidden="true"><use href="#orbit"/></svg>Trascina per ruotare</span>
+<div class="tool-group"><button id="zoom-out" title="Allontana" aria-label="Allontana"><svg><use href="#minus"/></svg></button><button id="zoom-in" title="Avvicina" aria-label="Avvicina"><svg><use href="#plus"/></svg></button><button id="reset-view" title="Ripristina la vista" aria-label="Ripristina la vista"><svg><use href="#reset"/></svg></button></div></div>
+</div>
+</div></section>
+<section class="soundtrack" aria-label="Riproduttore della scena">
+<div class="perfs" aria-hidden="true"></div>
+<div class="sound-inner">
+<button id="play-audio" class="play" aria-label="Riproduci l’audio della scena" title="Riproduci"><svg aria-hidden="true"><use href="#play"/></svg></button>
+<div class="track-title"><div class="eyebrow">Audio originale</div><h2>La scena del cavalluccio</h2></div>
+<div class="timeline"><div class="wave"><canvas id="wave" aria-hidden="true"></canvas><input id="seek" type="range" min="0" max="451.535" step="0.1" value="0" aria-label="Posizione nell’audio" aria-valuetext="0 minuti e 0 secondi"></div>
+<div class="time-row"><span><span id="elapsed">0:00</span><span class="time-divider"> / </span><span id="duration">7:32</span></span><span class="loop"><svg aria-hidden="true"><use href="#loop"/></svg>In loop</span></div></div>
+<button id="mute-audio" class="mute" aria-label="Disattiva il suono" title="Disattiva il suono" aria-pressed="false"><svg aria-hidden="true"><use href="#volume"/></svg></button>
+</div><p id="audio-error" role="status" hidden></p>
+<audio id="sound" preload="metadata" loop playsinline src="assets/scena.m4a"></audio>
+</section>
+<section class="dedication" aria-labelledby="dedication-heading">
+  <h2 id="dedication-heading">A Luciano De Crescenzo</h2>
+  <div class="dedication-letter">
+    <p>Ho trovato un uso per uno di quegli spaghi troppo corti. Ci ho legato questo cavalluccio al ricordo della tua voce. È avanzato perfino un pezzetto.</p>
+    <p class="signature">Biagio Raucci</p>
+  </div>
+</section>
+</main>
+<footer><span>Webapp di <strong>Biagio Raucci</strong></span><span>Ricostruzione della statuina · Three.js</span></footer>
+</div>
+<script src="colori.js"></script>
+<script type="module" src="app.js"></script>
+</body></html>
